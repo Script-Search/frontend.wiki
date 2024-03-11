@@ -1,4 +1,28 @@
+# The Homepage
 When opening our homepage, the use should see the following at the center of the browser:  
 ![Home page](https://github.com/Script-Search/Frontend/assets/98334390/64f620f8-0011-40bb-bbe8-c33b3a78c3e4)
 
-There are two textboxes for user input. The first textbox will parse URL's that the user will provide. Currently the supported links are YouTube video, channel or playlist links. The second textbox will perform the query the user inputs.
+There are two textboxes for user input.  
+The first textbox will parse URL's that the user will provide.  
+Currently the supported links are YouTube video, channel or playlist links.  
+The second textbox will perform the query the user inputs.
+
+# Providing a URL
+As mentioned earlier, the supported URLs are
+* Video Links
+* Playlist Links
+* Channel Links
+
+When the user provides one of these links, the application will load the transcripts from these videos into its internal database.
+
+# Performing a Query
+Once the user performs a query the following would be displayed to the user:  
+![Search Results](https://github.com/Script-Search/Frontend/assets/98334390/83af6651-debf-4497-879d-3c88ab86b93b)
+This query was performed with the search phrase of "python".  
+Each of the cards displayed will contain the thumbnail of the video, its title and its uploader.  
+
+Once the user clicks on the card the following will be displayed:  
+![image](https://github.com/Script-Search/Frontend/assets/98334390/1555f1d7-ffe3-4bf0-aa71-9b2d298efbe4)  
+This view shows a list of occurrences within the video where the search query appears.  
+Each list item consists of a timestamp link and the snippet from the video.  
+The timestamp link, when clicked on, will redirect the user directly to the timestamp indicated within the video.
