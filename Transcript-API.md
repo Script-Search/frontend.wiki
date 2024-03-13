@@ -4,13 +4,13 @@ The transcript API is responsible for taking the user input, parsing the relevan
 This section will cover what the transcript API will do with this input textbox.  
 ![URL Input box](https://github.com/Script-Search/Frontend/assets/98334390/56414d9d-e3b3-4505-8241-238f9458edb7)
 
-If the URL is a valid YouTube video link, the API will send this link to Pub/Sub..  
-If the URL is a valid YouTube playlist link, the API will retrieve the first 250 videos from this playlist and send them all to Pub/Sub.  
-If the URL is a valid YouTube channel link, the API will retrieve the first 250 videos from the channel and send them all to Pub/Sub.
+If the URL is a valid YouTube video link, the API will send this link to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
+If the URL is a valid YouTube playlist link, the API will retrieve the first 250 videos from this playlist and send them all to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
+If the URL is a valid YouTube channel link, the API will retrieve the first 250 videos from the channel and send them all to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).
 
 # The Query Input
 This section will cover what the transcript API will do with this input textbox.  
 ![Query Input box](https://github.com/Script-Search/Frontend/assets/98334390/4f2e62cb-b1ad-4744-8b48-d04ac2079e9d)
 
 The API will use this query to search through our database using Typesense.  
-The database consists of video transcript from the Pub/Sub.
+The database consists of video transcript from the [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).
