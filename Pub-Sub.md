@@ -1,0 +1,2 @@
+Pub/Sub will take a single YouTube video URL and place its transcript within our firebase database.  
+Using [YT DLP](https://github.com/yt-dlp/yt-dlp), we download the transcript of a video, do some preprocessing, and place the transcript within the database.
