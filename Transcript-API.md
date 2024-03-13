@@ -6,7 +6,9 @@ This section will cover what the transcript API will do with this input textbox.
 
 If the URL is a valid YouTube video link, the API will send this link to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
 If the URL is a valid YouTube playlist link, the API will retrieve the first 250 videos from this playlist and send them all to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
-If the URL is a valid YouTube channel link, the API will retrieve the first 250 videos from the channel and send them all to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).
+If the URL is a valid YouTube channel link, the API will retrieve the first 250 videos from the channel and send them all to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
+If the URL is not one of the three prior links the following error message will be displayed to the user:  
+Image Here
 
 # The Query Input
 This section will cover what the transcript API will do with this input textbox.  
