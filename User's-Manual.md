@@ -15,6 +15,10 @@ As mentioned earlier, the supported URLs are
 
 When the user provides one of these links, the application will load the transcripts from these videos into its internal database.
 
+## Restrictions
+If the user provides an unsupported URL, the application will display an error message.  
+This ensures that only searchable videos are present within the database.
+
 # Performing a Query
 Once the user performs a query the following would be displayed to the user:  
 ![Search Results](https://github.com/Script-Search/Frontend/assets/98334390/83af6651-debf-4497-879d-3c88ab86b93b)
