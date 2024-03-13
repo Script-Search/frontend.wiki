@@ -26,3 +26,7 @@ Once the user clicks on the card the following will be displayed:
 This view shows a list of occurrences within the video where the search query appears.  
 Each list item consists of a timestamp link and the snippet from the video.  
 The timestamp link, when clicked on, will redirect the user directly to the timestamp indicated within the video.
+
+## Restrictions
+The User CANNOT search for more than `LIMIT` words at a time to ensure efficiency.  
+Too many words would cause the search algorithm to slow dramatically.
