@@ -12,5 +12,5 @@ If the URL is a valid YouTube channel link, the API will retrieve the first 250 
 This section will cover what the transcript API will do with this input textbox.  
 ![Query Input box](https://github.com/Script-Search/Frontend/assets/98334390/4f2e62cb-b1ad-4744-8b48-d04ac2079e9d)
 
-The API will use this query to search through our database using Typesense.  
+The API will use this query to search through our database using [Typesense](https://typesense.org/).  
 The database consists of video transcript from the [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).
