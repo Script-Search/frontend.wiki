@@ -31,18 +31,15 @@ https://youtube.com/watch?v=jNQXAC9IVRw
 http://youtube.com/watch?v=jNQXAC9IVRw
 //youtube.com/watch?v=jNQXAC9IVRw
 youtube.com/watch?v=jNQXAC9IVRw
-
 https://m.youtube.com/watch?v=jNQXAC9IVRw
 http://m.youtube.com/watch?v=jNQXAC9IVRw
 //m.youtube.com/watch?v=jNQXAC9IVRw
 m.youtube.com/watch?v=jNQXAC9IVRw
-
 https://www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
 http://www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
 //www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
 www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
 youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
-
 https://www.youtube.com/embed/jNQXAC9IVRw?autoplay=1
 https://www.youtube.com/embed/jNQXAC9IVRw
 http://www.youtube.com/embed/jNQXAC9IVRw
@@ -52,14 +49,25 @@ https://youtube.com/embed/jNQXAC9IVRw
 http://youtube.com/embed/jNQXAC9IVRw
 //youtube.com/embed/jNQXAC9IVRw
 youtube.com/embed/jNQXAC9IVRw
-
 https://youtu.be/jNQXAC9IVRw?t=1
 https://youtu.be/jNQXAC9IVRw
 http://youtu.be/jNQXAC9IVRw
 //youtu.be/jNQXAC9IVRw
 youtu.be/jNQXAC9IVRw
+```
 
-https://www.youtube.com/HamdiKickProduction?v=jNQXAC9IVRw
+## Valid Playlist URL Formats
+```txt
+https://www.youtube.com/playlist?list=PLBRObSmbZluRiGDWMKtOTJiLy3q0zIfd7
+```
+
+## Valid Channel URL Formats
+```txt
+https://www.youtube.com/@jawed
+https://www.youtube.com/@jawed/videos
+https://www.youtube.com/@jawed/featured
+https://www.youtube.com/c/jawed
+https://www.youtube.com/channel/UC4QobU6STFB0P71PMvOGN5A
 ```
 
 # Performing a Query
