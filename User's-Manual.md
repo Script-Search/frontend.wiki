@@ -72,7 +72,7 @@ https://www.youtube.com/channel/UC4QobU6STFB0P71PMvOGN5A
 
 # Performing a Query
 Once the user performs a query the following would be displayed to the user:  
-![Search Results](https://github.com/Script-Search/Frontend/assets/98334390/83af6651-debf-4497-879d-3c88ab86b93b)
+![Search Results](https://github.com/Script-Search/Frontend/assets/98334390/3bc85590-81f4-45a6-9ff9-d20145da4f09)
 This query was performed with the search phrase of "python".  
 Each of the cards displayed will contain the thumbnail of the video, its title and its uploader.  
 
