@@ -19,6 +19,49 @@ When the user provides one of these links, the application will load the transcr
 If the user provides an unsupported URL, the application will display an error message.  
 This ensures that only searchable videos are present within the database.
 
+## Valid Video URL Formats
+The following is a list of video URL formats that will be accepted
+```txt
+https://www.youtube.com/watch?v=jNQXAC9IVRw&feature=featured
+https://www.youtube.com/watch?v=jNQXAC9IVRw
+http://www.youtube.com/watch?v=jNQXAC9IVRw
+//www.youtube.com/watch?v=jNQXAC9IVRw
+www.youtube.com/watch?v=jNQXAC9IVRw
+https://youtube.com/watch?v=jNQXAC9IVRw
+http://youtube.com/watch?v=jNQXAC9IVRw
+//youtube.com/watch?v=jNQXAC9IVRw
+youtube.com/watch?v=jNQXAC9IVRw
+
+https://m.youtube.com/watch?v=jNQXAC9IVRw
+http://m.youtube.com/watch?v=jNQXAC9IVRw
+//m.youtube.com/watch?v=jNQXAC9IVRw
+m.youtube.com/watch?v=jNQXAC9IVRw
+
+https://www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
+http://www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
+//www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
+www.youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
+youtube.com/v/jNQXAC9IVRw?fs=1&hl=en_US
+
+https://www.youtube.com/embed/jNQXAC9IVRw?autoplay=1
+https://www.youtube.com/embed/jNQXAC9IVRw
+http://www.youtube.com/embed/jNQXAC9IVRw
+//www.youtube.com/embed/jNQXAC9IVRw
+www.youtube.com/embed/jNQXAC9IVRw
+https://youtube.com/embed/jNQXAC9IVRw
+http://youtube.com/embed/jNQXAC9IVRw
+//youtube.com/embed/jNQXAC9IVRw
+youtube.com/embed/jNQXAC9IVRw
+
+https://youtu.be/jNQXAC9IVRw?t=1
+https://youtu.be/jNQXAC9IVRw
+http://youtu.be/jNQXAC9IVRw
+//youtu.be/jNQXAC9IVRw
+youtu.be/jNQXAC9IVRw
+
+https://www.youtube.com/HamdiKickProduction?v=jNQXAC9IVRw
+```
+
 # Performing a Query
 Once the user performs a query the following would be displayed to the user:  
 ![Search Results](https://github.com/Script-Search/Frontend/assets/98334390/83af6651-debf-4497-879d-3c88ab86b93b)
