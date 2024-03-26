@@ -83,5 +83,7 @@ Each list item consists of a timestamp link and the snippet from the video.
 The timestamp link, when clicked on, will redirect the user directly to the timestamp indicated within the video.
 
 ## Restrictions
-The User CANNOT search for more than `LIMIT` words at a time to ensure efficiency.  
-Too many words would cause the search algorithm to slow dramatically.
+The User CANNOT search for more than `5` words at a time to ensure efficiency.  
+Too many words would cause the search algorithm to slow dramatically.  
+Additionally the search algorithm assumes that order matters.  
+Essentially what this means is that is the user searches a phrase such as "YouTube channel", the search will return instances of "YouTube" followed by "channel".
