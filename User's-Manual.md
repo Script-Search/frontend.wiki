@@ -19,7 +19,7 @@ When the user provides one of these links, the application will load the transcr
 If the user provides an unsupported URL, the application will display an error message.  
 This ensures that only searchable videos are present within the database.
 
-## Valid Video URL Formats
+### Valid Video URL Formats
 The following is a list of video URL formats that will be accepted
 ```txt
 https://www.youtube.com/watch?v=jNQXAC9IVRw&feature=featured
@@ -56,12 +56,12 @@ http://youtu.be/jNQXAC9IVRw
 youtu.be/jNQXAC9IVRw
 ```
 
-## Valid Playlist URL Formats
+### Valid Playlist URL Formats
 ```txt
 https://www.youtube.com/playlist?list=PLBRObSmbZluRiGDWMKtOTJiLy3q0zIfd7
 ```
 
-## Valid Channel URL Formats
+### Valid Channel URL Formats
 ```txt
 https://www.youtube.com/@jawed
 https://www.youtube.com/@jawed/videos
