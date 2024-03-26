@@ -83,7 +83,7 @@ Each list item consists of a timestamp link and the snippet from the video.
 Clicking on a timestamp link will redirect the user directly to the timestamp indicated within the video.
 
 ## Restrictions
-The User CANNOT search for more than **5** words at a time to ensure efficiency.  
+The User **_CANNOT_** search for more than **5** words at a time to ensure efficiency.  
 Too many words would cause the search algorithm to slow dramatically.  
 Additionally the search algorithm prioritizes that order of the words within the query.  
 As an example is **the quick brown fox**.  
