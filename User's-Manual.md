@@ -86,6 +86,6 @@ The timestamp link, when clicked on, will redirect the user directly to the time
 The User CANNOT search for more than `5` words at a time to ensure efficiency.  
 Too many words would cause the search algorithm to slow dramatically.  
 Additionally the search algorithm prioritizes that order of the words within the query.  
-As am example is "the quick brown fox".  
-The search algorithm will search for "the" followed by "quick" followed by "brown" followed by "fox".  
+As am example is `the quick brown fox`.  
+The search algorithm will search for `the` followed by `quick` followed by `brown` followed by `fox`.  
 This ensures that phrase order is preserved.  
