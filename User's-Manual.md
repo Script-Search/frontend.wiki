@@ -19,7 +19,7 @@ If the user provides an unsupported URL, the application will display an error m
 This ensures that only searchable videos are present within the database.
 
 ### Valid Video URL Formats
-The following is a list of video URL formats that will be accepted
+The following is a list of video URL formats that will be accepted.
 ```txt
 https://www.youtube.com/watch?v=jNQXAC9IVRw&feature=featured
 https://www.youtube.com/watch?v=jNQXAC9IVRw
@@ -71,7 +71,7 @@ https://www.youtube.com/channel/UC4QobU6STFB0P71PMvOGN5A
 
 # Performing a Query
 In order to perform a query, the user must type text into one or both of the provided text boxes. There are two specific searches that the user can perform:
-1. If the user enters only a query, our entire database of videos will be searched for that query
+1. If the user enters only a query, our entire database of videos will be searched for that query.
 
 **Query:**
 
@@ -85,7 +85,7 @@ In order to perform a query, the user must type text into one or both of the pro
 
 ***
 
-2. If the user enters both a link and a query, the videos from the channel/playlist specified will be added to our database and searched for the user’s query
+2. If the user enters both a link and a query, the videos from the channel/playlist specified will be added to our database and searched for the user’s query.
 
 **Query:**
 
