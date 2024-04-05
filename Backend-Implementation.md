@@ -16,7 +16,7 @@ For the ids not present in our Firestore database (which acts like our cache), i
 
 In the future, this step could be combined with the transcript-api again as we leverage the firestore's REST API route better.
 
-## YT-Url-Consumer
+## YT-URL-Consumer
 This Cloud Function is triggered from the Pub/Sub topic from the above in order to be completely decoupled and asynchronous. This function leverages Golang's concurrency with goroutines in order to spin up lightweight threads that will handle the abundant I/O bound tasks. For each video id, we must make a request to get some metadata information about the video (using Innertube API). Then, after retrieving this information we can extract the transcript link and make a request to this. Finally, we process and sanitize the responses from both requests in order to build out a more readable data schema for our typesense database. The results of each batch are published to a final Pub/Sub topic that handles the database syncing.
 
 ## Upserting To Databases
@@ -25,3 +25,4 @@ Two separate Cloud Functions are triggered from a Pub/Sub topic in this step, ea
 **As of writing this in 4/5/2024, this entire process takes ~6-7 seconds for 250 videos**
 
 # Searching
+The searching algorithm relies heavily upon [Typesense](https://typesense.org/)
