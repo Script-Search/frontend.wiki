@@ -20,9 +20,12 @@ This section will cover what the transcript API will do with this input textbox.
 The API will use this query to search through our database using [Typesense](https://typesense.org/).  
 The database consists of video transcript from the [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).
 
-The user is only allowed to search a phrase up to `LIMIT` words, this is to ensure that the searching can be done efficiently.  
+The user is only allowed to search a phrase up to 5 words, this is to ensure that the searching can be done efficiently.  
 If the user exceeds this limit, the following is displayed to the user:  
 ![Error](https://github.com/Script-Search/Frontend/assets/98334390/4db6f953-99db-47e0-9237-a23eb9d0912e)
+
+Additionally certain common words, such as `the`, and special characters, such as `@` are ignored.  
+See ![this list](https://github.com/Script-Search/Frontend/blob/main/src/utils/validation.ts) for the full list of ignored words and characters.
 
 # Filtered Results
 If the user provides both a channel URL and search query, the results will be restricted to videos uploaded by that channel.  
