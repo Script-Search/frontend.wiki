@@ -1,7 +1,6 @@
 # The Homepage
 When opening our homepage, the use should see the following at the center of the browser:  
-![Home page](https://github.com/Script-Search/Frontend/assets/98334390/36de7492-61f2-4c5d-970c-be5a23f7fedd)
-
+![Home page](https://github.com/Script-Search/Frontend/assets/98334390/9dcb0b48-e304-483b-89eb-0417cee10aee)
 
 There are two textboxes for user input.  
 The first textbox will parse URL's that the user will provide.  
