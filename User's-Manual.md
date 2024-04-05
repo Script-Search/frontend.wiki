@@ -2,10 +2,9 @@
 When opening our homepage, the use should see the following at the center of the browser:  
 ![Home page](https://github.com/Script-Search/Frontend/assets/98334390/9dcb0b48-e304-483b-89eb-0417cee10aee)
 
-There are two textboxes for user input.  
-The first textbox will parse URL's that the user will provide.  
-Currently the supported links are YouTube video, channel or playlist links.  
-The second textbox will perform the query the user inputs.
+There are two textboxes for user input:  
+* The first textbox will hold the URL that the user provides.  
+* The second textbox will hold the query the user wants to search for.
 
 # Providing a URL
 As mentioned earlier, the supported URLs are
@@ -83,9 +82,9 @@ Each list item consists of a timestamp link and the snippet from the video.
 Clicking on a timestamp link will redirect the user directly to the timestamp indicated within the video.
 
 ## Restrictions
-The User **_CANNOT_** search for more than **5** words at a time to ensure efficiency.  
-Too many words would cause the search algorithm to slow dramatically.  
-Additionally the search algorithm prioritizes that order of the words within the query.  
-As an example is **the quick brown fox**.  
-The search algorithm will search for **the** followed by **quick** followed by **brown** followed by **fox**.  
-This ensures that phrase order is preserved.  
+* Our search ignores case, and queries are matched exactly with portions of the transcript. (i.e. entering the query **the quick brown fox** will search for **the** followed by **quick** followed by **brown** followed by **fox**.) This ensures that phrase order is preserved.
+* When providing a channel or playlist link, it must be a direct YouTube link (i.e. 'youtube.com' or 'youtu.be', NOT tinyurls or shortened links).
+* We only search the 250 most recent videos in the link provided, and our search will return at most 250 results.
+* Only English language transcripts are searched by our application.
+* Queries must be 5 words or less and shorter than 75 characters as too many words or characters would cause the search algorithm to slow dramatically.
+* Searching common words such as 'the' or 'a' is not allowed.  
