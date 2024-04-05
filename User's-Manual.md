@@ -7,7 +7,7 @@ There are two textboxes for user input:
 * The second textbox will hold the query the user wants to search for.
 
 # Providing a URL
-As mentioned earlier, the supported URLs are
+The supported types of URLs are
 * Video Links
 * Playlist Links
 * Channel Links
