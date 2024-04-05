@@ -40,7 +40,7 @@ This syncs both databases essentially in parallel and prepopulates the results i
 **As of writing this in 4/5/2024, this entire process takes ~6-7 seconds for 250 videos**
 
 # Searching
-The searching algorithm relies heavily upon [Typesense](https://typesense.org/) as the basis.
+The searching algorithm relies heavily upon [Typesense](https://typesense.org/) as the basis.  
 The system is structured with the following components:
 - Typesense Client: Responsible for initialization and communication with the Typesense API.
 - Search Typesense: Executes search queries and processes search results.
