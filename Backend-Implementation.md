@@ -14,7 +14,7 @@ When a user enters a URL in the frontend (video, playlist, channel), it kickstar
 ## Cache Checking
 Another Cloud Function is triggered to read from the Pub/Sub topic in order to decouple the cache checking *for now*. Golang is used within this part as the client libraries support more endpoints, allowing us to check multiple ids in just one query AND also allows us to merely check for id existence, saving on precious memory. 
 
-For the ids not present in our Firestore database (which acts like our cache), it pushes lists to another Pub/Sub topic for another cloud function. During this step, we implement client-side batching to reduce the overall network bandwidth of our system and also to leverage bulk upsert endpoints later down the line. This client-side batching takes an overall list and splits it into batch lengths of BATCH_SIZE to publish to the topic.
+For the ids not present in our Firestore database (which acts like our cache), it pushes lists to another Pub/Sub topic for another cloud function. During this step, we implement client-side batching to reduce the overall network bandwidth of our system and also to leverage bulk upsert endpoints later down the line. This client-side batching takes an overall list and splits it into batch lengths of `BATCH_SIZE` to publish to the topic.
 
 In the future, this step could be combined with the transcript-api again as we leverage the firestore's REST API route better.
 
