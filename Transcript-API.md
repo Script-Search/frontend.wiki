@@ -4,9 +4,11 @@ The transcript API is responsible for taking the user input, parsing the relevan
 This section will cover what the transcript API will do with this input textbox.  
 ![URL Input box](https://github.com/Script-Search/Frontend/assets/98334390/56414d9d-e3b3-4505-8241-238f9458edb7)
 
-If the URL is a valid YouTube video link, the API will send this link to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
-If the URL is a valid YouTube playlist link, the API will retrieve the first 250 videos from this playlist and send them all to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
-If the URL is a valid YouTube channel link, the API will retrieve the first 250 videos from the channel and send them all to [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).  
+If the URL is a valid YouTube video link, the API will send this link to be inserted.  
+If the URL is a valid YouTube playlist link, the API will retrieve the first 250 videos from this playlist and send them all to be inserted.  
+If the URL is a valid YouTube channel link, the API will retrieve the first 250 videos from the channel and send them all to be inserted.  
+See [this page](https://github.com/Script-Search/Frontend/wiki/Backend-Implementation#upserting-to-databases) for more information about inserting to the database.
+
 If the URL is not one of the three prior links the following error message will be displayed to the user:  
 ![Invalid URL](https://github.com/Script-Search/Frontend/assets/98334390/ab766683-8996-4994-9f47-22abdfb88ba9)
 
