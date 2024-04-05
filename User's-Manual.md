@@ -70,16 +70,33 @@ https://www.youtube.com/channel/UC4QobU6STFB0P71PMvOGN5A
 ```
 
 # Performing a Query
-Once the user performs a query the following would be displayed to the user:  
-![Search Results](https://github.com/Script-Search/Frontend/assets/98334390/3bc85590-81f4-45a6-9ff9-d20145da4f09)
-This query was performed with the search phrase of **python**.  
-Each of the cards displayed will contain the thumbnail of the video, its title and its uploader.  
+In order to perform a query, the user must type text into one or both of the provided text boxes. There are two specific searches that the user can perform:
+1. If the user enters only a query, our entire database of videos will be searched for that query
+
+Query:
+
+![onlyQuery](https://github.com/Script-Search/Frontend/assets/85811520/806c9210-fd40-4da4-8c2b-e89263523d1a)
+
+Results:
+
+![onlyQueryResults](https://github.com/Script-Search/Frontend/assets/85811520/3363fb86-7ab3-43f9-9945-b812c38c60c2)
+
+2. If the user enters both a link and a query, the videos from the channel/playlist specified will be added to our database and searched for the user’s query
+
+Query:
+
+![linkAndQuery](https://github.com/Script-Search/Frontend/assets/85811520/13522d72-2964-4721-9d02-f402fcded9c2)
+
+Results:
+
+![linkAndQueryResults](https://github.com/Script-Search/Frontend/assets/85811520/a4c6008a-e1bb-4b77-a911-2993f953db34)
+
+As shown above, each of the cards displayed contains the thumbnail of the video, its title and its uploader.  
 
 Once the user clicks on the card the following will be displayed:  
-![Card](https://github.com/Script-Search/Frontend/assets/98334390/1555f1d7-ffe3-4bf0-aa71-9b2d298efbe4)  
-This view shows a list of occurrences within the video where the search query appears.  
-Each list item consists of a timestamp link and the snippet from the video.  
-Clicking on a timestamp link will redirect the user directly to the timestamp indicated within the video.
+![modal](https://github.com/Script-Search/Frontend/assets/85811520/864e3cf3-26da-47ab-a6b4-7f3d95b3f98b)
+
+This view shows a list of occurrences within the video where the search query appears. Each list item represents one occurrence of the query in the video. It consists of a timestamped YouTube link and a snippet from the transcript at that timestamp, with the queried word bolded. Clicking on a timestamped link will redirect the user directly to the video at that timestamp.
 
 ## Restrictions
 * Our search ignores case, and queries are matched exactly with portions of the transcript. (i.e. entering the query **the quick brown fox** will search for **the** followed by **quick** followed by **brown** followed by **fox**.) This ensures that phrase order is preserved.
