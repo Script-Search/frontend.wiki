@@ -10,6 +10,9 @@ If the URL is a valid YouTube channel link, the API will retrieve the first 250 
 If the URL is not one of the three prior links the following error message will be displayed to the user:  
 ![Invalid URL](https://github.com/Script-Search/Frontend/assets/98334390/ab766683-8996-4994-9f47-22abdfb88ba9)
 
+The user can provide just the URL with no query.  
+In this case, the database will be populated as per the URL provided but no searches will be made.
+
 # The Query Input
 This section will cover what the transcript API will do with this input textbox.  
 ![Query Input box](https://github.com/Script-Search/Frontend/assets/98334390/4f2e62cb-b1ad-4744-8b48-d04ac2079e9d)
@@ -28,3 +31,5 @@ For example, providing the channel [Jacksepticeye](https://www.youtube.com/@jack
 
 A similar thing will happen when the user provides both a playlist URL and search query.  
 However the filtered results are videos present within the playlist.
+
+Filtered results are also present with the user provides a video URL and a search query.
