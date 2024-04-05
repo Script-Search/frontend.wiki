@@ -21,7 +21,10 @@ The user is only allowed to search a phrase up to `LIMIT` words, this is to ensu
 If the user exceeds this limit, the following is displayed to the user:  
 ![Error](https://github.com/Script-Search/Frontend/assets/98334390/4db6f953-99db-47e0-9237-a23eb9d0912e)
 
-# Results
+# Filtered Results
 If the user provides both a channel URL and search query, the results will be restricted to videos uploaded by that channel.  
 For example, providing the channel [Jacksepticeye](https://www.youtube.com/@jacksepticeye) and the query `game` will result in:  
 ![Filtered result](https://github.com/Script-Search/Frontend/assets/98334390/3432f6ca-bda4-4e1e-8eba-f2c22b6bd305)
+
+A similar thing will happen when the user provides both a playlist URL and search query.  
+However the filtered results are videos present within the playlist.
