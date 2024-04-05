@@ -20,3 +20,8 @@ The database consists of video transcript from the [Pub/Sub](https://github.com/
 The user is only allowed to search a phrase up to `LIMIT` words, this is to ensure that the searching can be done efficiently.  
 If the user exceeds this limit, the following is displayed to the user:  
 ![Error](https://github.com/Script-Search/Frontend/assets/98334390/4db6f953-99db-47e0-9237-a23eb9d0912e)
+
+# Results
+If the user provides both a channel URL and search query, the results will be restricted to videos uploaded by that channel.  
+For example, providing the channel [Jacksepticeye](https://www.youtube.com/@jacksepticeye) and the query `game` will result in:  
+![Filtered result](https://github.com/Script-Search/Frontend/assets/98334390/3432f6ca-bda4-4e1e-8eba-f2c22b6bd305)
