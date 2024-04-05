@@ -102,6 +102,8 @@ Once the user clicks on the card the following will be displayed:
 
 This view shows a list of occurrences within the video where the search query appears. Each list item represents one occurrence of the query in the video. It consists of a timestamped YouTube link and a snippet from the transcript at that timestamp, with the queried word bolded. Clicking on a timestamped link will redirect the user directly to the video at that timestamp.
 
+To close out of this menu, the user can press the "Close" button, click outside of the popup, or press the "Escape" key.
+
 ## Restrictions
 * Our search ignores case, and queries are matched exactly with portions of the transcript. (i.e. entering the query **the quick brown fox** will search for **the** followed by **quick** followed by **brown** followed by **fox**.) This ensures that phrase order is preserved.
 * When providing a channel or playlist link, it must be a direct YouTube link (i.e. 'youtube.com' or 'youtu.be', NOT tinyurls or shortened links).
