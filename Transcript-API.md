@@ -15,7 +15,7 @@ In this case, the database will be populated as per the URL provided but no sear
 
 # The Query Input
 This section will cover what the transcript API will do with this input textbox.  
-![Query Input box](https://github.com/Script-Search/Frontend/assets/98334390/4f2e62cb-b1ad-4744-8b48-d04ac2079e9d)
+![Query Input box](https://github.com/Script-Search/Frontend/assets/98334390/b7cf12e7-ee90-4ec7-ad1b-2aa1b44dee4e)
 
 The API will use this query to search through our database using [Typesense](https://typesense.org/).  
 The database consists of video transcript from the [Pub/Sub](https://github.com/Script-Search/Frontend/wiki/Pub-Sub).
