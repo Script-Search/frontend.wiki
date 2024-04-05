@@ -73,21 +73,25 @@ https://www.youtube.com/channel/UC4QobU6STFB0P71PMvOGN5A
 In order to perform a query, the user must type text into one or both of the provided text boxes. There are two specific searches that the user can perform:
 1. If the user enters only a query, our entire database of videos will be searched for that query
 
-Query:
+**Query:**
 
-![onlyQuery](https://github.com/Script-Search/Frontend/assets/85811520/806c9210-fd40-4da4-8c2b-e89263523d1a)
+![onlyQuery](https://github.com/Script-Search/Frontend/assets/85811520/f92bbcdc-b46b-473d-9bc5-9506ed0d23d5)
 
-Results:
+
+**Results:**
 
 ![onlyQueryResults](https://github.com/Script-Search/Frontend/assets/85811520/3363fb86-7ab3-43f9-9945-b812c38c60c2)
 
+
+***
+
 2. If the user enters both a link and a query, the videos from the channel/playlist specified will be added to our database and searched for the user’s query
 
-Query:
+**Query:**
 
 ![linkAndQuery](https://github.com/Script-Search/Frontend/assets/85811520/13522d72-2964-4721-9d02-f402fcded9c2)
 
-Results:
+**Results:**
 
 ![linkAndQueryResults](https://github.com/Script-Search/Frontend/assets/85811520/a4c6008a-e1bb-4b77-a911-2993f953db34)
 
