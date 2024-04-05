@@ -7,7 +7,7 @@ There are two textboxes for user input:
 * The second textbox will hold the query the user wants to search for.
 
 # Providing a URL
-The supported types of URLs are
+Supported types of URLs:
 * Video Links
 * Playlist Links
 * Channel Links
@@ -87,4 +87,5 @@ Clicking on a timestamp link will redirect the user directly to the timestamp in
 * We only search the 250 most recent videos in the link provided, and our search will return at most 250 results.
 * Only English language transcripts are searched by our application.
 * Queries must be 5 words or less and shorter than 75 characters as too many words or characters would cause the search algorithm to slow dramatically.
-* Searching common words such as 'the' or 'a' is not allowed.  
+* Searching common words such as 'the' or 'a' is not allowed.
+* Special characters in a query will be ignored except for apostrophes (') and the plus symbol (+) will be converted to the word 'plus' if provided in a query.
