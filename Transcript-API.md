@@ -25,7 +25,7 @@ If the user exceeds this limit, the following is displayed to the user:
 ![Error](https://github.com/Script-Search/Frontend/assets/98334390/4db6f953-99db-47e0-9237-a23eb9d0912e)
 
 Additionally certain common words, such as `the`, and special characters, such as `@` are ignored.  
-See ![this list](https://github.com/Script-Search/Frontend/blob/main/src/utils/validation.ts) for the full list of ignored words and characters.
+See [this list](https://github.com/Script-Search/Frontend/blob/main/src/utils/validation.ts) for the full list of ignored words and characters.
 
 # Filtered Results
 If the user provides both a channel URL and search query, the results will be restricted to videos uploaded by that channel.  
