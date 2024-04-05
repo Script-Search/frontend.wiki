@@ -19,4 +19,4 @@ The database consists of video transcript from the [Pub/Sub](https://github.com/
 
 The user is only allowed to search a phrase up to `LIMIT` words, this is to ensure that the searching can be done efficiently.  
 If the user exceeds this limit, the following is displayed to the user:  
-`Image`
+![Error](https://github.com/Script-Search/Frontend/assets/98334390/4db6f953-99db-47e0-9237-a23eb9d0912e)
