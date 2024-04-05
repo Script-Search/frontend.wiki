@@ -47,3 +47,20 @@ The system is structured with the following components:
 - Find Indexes: Identifies indexes of words or phrases within transcript data.
 - Mark Word: Marks occurrences of words within sentences using `<mark>` tags.
 - Initialization Functions: Initializes the Typesense client and ensures readiness for search operations.
+
+## Individual Components
+1. Typesense Client Initialization
+The `init_typesense()` function initializes the Typesense client with the necessary connection parameters, such as the host URL, port, and API key.
+It ensures that the client is created only once and is ready for subsequent operations.
+
+2. Search Operation
+The `search_typesense()` function executes search queries on the transcript data stored in Typesense.
+It constructs the search query based on provided parameters and retrieves search results.
+
+3. Find Indexes
+The `find_indexes()` function identifies the indexes of specific words or phrases within the transcript data.
+It distinguishes between single-word queries and multi-word queries and employs different strategies for each.
+
+4. Mark Word
+The `mark_word()` function marks occurrences of a word within a sentence by wrapping them in `<mark>` tags.
+It employs regular expressions with word boundaries to find and replace occurrences, ensuring case insensitivity.
