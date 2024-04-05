@@ -1,13 +1,15 @@
 Backend is split between two parts:
-- Scraping and indexing Youtube videos and transcript
+- Scraping and indexing YouTube videos and transcript
 - Searching through transcripts
 
-To accomplish this, we use a centralized API that routes requests from the frontend. This way, we're able to distinguish between these two cases properly and support both functionality seamlessly. This centralized API uses Python and uses a modified version of YT-DLP that enables faster meta-data extraction of videos so that their ids can be piped for potential scraping.
+To accomplish this, we use a centralized API that routes requests from the frontend.
+This way, we are able to distinguish between these two cases properly and support both functionality seamlessly.
+This centralized API uses Python and uses a modified version of YT-DLP that enables faster meta-data extraction of videos so that their ids can be piped for potential scraping.
 
 # Scraping
 
 ## Transcript API
-When a user enters a URL in the frontend (video, playlist, channel), it kickstarts the scraping pipeline within the backend. The transcript-api first determines the relevant info to gather from the URL, either extracting the id from the video or decomposing the playlist/channel videos to create a list of video ids. Once this is gathered, transcript-api pushes the entire list to a Pub/Sub topic and returns a response to the user immediately.
+When a user enters a URL in the frontend (video, playlist, channel), it kickstarts the scraping pipeline within the backend. The `transcript-api` first determines the relevant info to gather from the URL, either extracting the id from the video or decomposing the playlist/channel videos to create a list of video ids. Once this is gathered, `transcript-api` pushes the entire list to a Pub/Sub topic and returns a response to the user immediately.
 
 ## Cache Checking
 Another Cloud Function is triggered to read from the Pub/Sub topic in order to decouple the cache checking *for now*. Golang is used within this part as the client libraries support more endpoints, allowing us to check multiple ids in just one query AND also allows us to merely check for id existence, saving on precious memory. 
