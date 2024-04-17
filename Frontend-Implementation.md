@@ -22,7 +22,7 @@ For instance, searching for "Python" will give a card view that looks like this:
 
 Clicking on a video will bring up an in-browser window that looks like this:
 
-![Hits View](https://github.com/Script-Search/Frontend/assets/90527850/4c1d5715-c237-440c-a97c-9044f169aee7)
+![Hits View](https://github.com/Script-Search/frontend/assets/142958013/d3e7d3a5-cefa-4d2f-8806-9eb49352dd39)
 
 
 # Additional Features
