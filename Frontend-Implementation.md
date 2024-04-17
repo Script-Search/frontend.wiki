@@ -31,17 +31,17 @@ To make our searching feasible, we decided on limitations on word and character 
 
 Entering a search query like "the quick brown fox jumps over the lazy dog" (longer than 5 words) results in the following:
 
-![Word Limit](https://github.com/Script-Search/Frontend/assets/90527850/e5561549-1b59-479e-8880-fc27fa79b2fe)
+![Word Limit](https://github.com/Script-Search/frontend/assets/142958013/525d0917-75cd-4c51-b13c-a3f74942ded4)
 
 Entering a search query like "the" (too common of a word) results in the following:
 
-![Common Word](https://github.com/Script-Search/Frontend/assets/90527850/156f5725-4aaf-490e-bc46-eb0cdb026cb8)
+![Common Word](https://github.com/Script-Search/frontend/assets/142958013/81405a9d-2715-4c63-8cf9-955744a1934f)
 
 In addition, any errors returned by the backend are handled similarly.
 
 Entering a URL like "google.com" results in the following:
 
-![Incorrect URL](https://github.com/Script-Search/Frontend/assets/90527850/78d346cb-e30b-4392-b4ba-337b2bcd39e0)
+![Invalid URL](https://github.com/Script-Search/frontend/assets/142958013/6d075ad9-9193-418b-ba77-70deba8718ec)
 
 ### Caching
 To improve usability, we implement a simple in-memory cache to store the five most recent URL requests. This is done by simply storing the URLs and the respective response given by the API (which should be fairly small).
