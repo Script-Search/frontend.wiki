@@ -18,7 +18,7 @@ The search results are populated into a *card* view, separating distinct videos 
 
 For instance, searching for "Python" will give a card view that looks like this:
 
-![Card View](https://github.com/Script-Search/Frontend/assets/90527850/c89ece87-c877-42ad-a7e7-baee8250500b)
+![Card View](https://github.com/Script-Search/frontend/assets/142958013/c9025bbf-a344-4e51-8300-5184283be858)
 
 Clicking on a video will bring up an in-browser window that looks like this:
 
