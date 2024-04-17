@@ -39,7 +39,7 @@ Entering a search query like "the" (too common of a word) results in the followi
 
 In addition, any errors returned by the backend are handled similarly.
 
-Entering a URL like "google.com" results in the following:
+Entering a URL like "www.google.com" results in the following:
 
 ![Invalid URL](https://github.com/Script-Search/frontend/assets/142958013/6d075ad9-9193-418b-ba77-70deba8718ec)
 
